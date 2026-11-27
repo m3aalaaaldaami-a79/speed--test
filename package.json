@@ -1,0 +1,17 @@
+{
+  "name": "alaaspeedtest",
+  "version": "1.0.0",
+  "description": "alaa speedtest | قياس سرعة الإ — Built with HTML2APK Studio Pro",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "build:apk": "cd android && ./gradlew assembleDebug"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}

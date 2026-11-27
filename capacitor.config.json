@@ -1,0 +1,21 @@
+{
+  "appId": "com.html2apk.mytasks",
+  "appName": "alaa speedtest | قياس سرعة الإ",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#0b1120"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1800,
+      "backgroundColor": "#0b1120",
+      "showSpinner": false
+    }
+  }
+}
